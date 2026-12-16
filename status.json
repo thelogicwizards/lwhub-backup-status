@@ -1,7 +1,7 @@
 {
  "texting": "none",
  "dashboard": false,
- "main_status_page": false,
+ "main_status_page": true,
  "incidents": [],
- "changed": 1797380135072
+ "changed": 1797380471530
 }
